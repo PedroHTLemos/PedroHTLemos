@@ -19,7 +19,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
 - **Testes:** Jest, Supertest, Pytest, JUnit/MockMvc, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
-- **IA:** Gemini (Vertex AI), DeepSeek
+- **IA:** Gemini (Vertex AI), OpenAI API, DeepSeek API
 - **Power Platform:** Power Apps, Power Automate, Power BI
 
 **Também conheço:** NestJS, MongoDB
@@ -32,7 +32,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 
 **[Amillan](https://amillan.com.br)**
 
-SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural. React, Node.js e PostgreSQL/PostGIS, com integração a LLMs (Gemini e DeepSeek) e fallback entre provedores.
+SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural. React, Node.js e PostgreSQL/PostGIS, com IA no Gemini (Vertex AI), validação das respostas e cerca de 5.900 testes automatizados.
 
 **[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
 
