@@ -17,7 +17,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
-- **Testes:** Pytest, k6
+- **Testes:** Pytest, JUnit/MockMvc, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
 - **IA:** Gemini (Vertex AI), DeepSeek
 - **Power Platform:** Power Apps, Power Automate, Power BI
@@ -36,7 +36,7 @@ SaaS de planejamento de viagens que gera roteiros a partir de descrições em li
 
 **[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
 
-Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key, cache-aside com lock contra cache stampede e testes de carga com k6.
+Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, 37 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
 
 **[AsyncTask Hub](https://github.com/PedroHTLemos/async-task-hub)**
 
