@@ -17,7 +17,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
-- **Testes:** Pytest, JUnit/MockMvc, k6
+- **Testes:** Jest, Supertest, Pytest, JUnit/MockMvc, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
 - **IA:** Gemini (Vertex AI), DeepSeek
 - **Power Platform:** Power Apps, Power Automate, Power BI
@@ -33,6 +33,10 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 **[Amillan](https://amillan.com.br)**
 
 SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural. React, Node.js e PostgreSQL/PostGIS, com integração a LLMs (Gemini e DeepSeek) e fallback entre provedores.
+
+**[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
+
+Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e 62 testes de integração (Jest + Supertest) contra PostgreSQL real, rodando no GitHub Actions.
 
 **[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
 
