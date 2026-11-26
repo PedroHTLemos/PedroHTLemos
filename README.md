@@ -17,7 +17,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
-- **Testes:** Jest, Supertest, Pytest, JUnit/MockMvc, k6
+- **Testes:** Vitest, Jest, Supertest, Pytest, JUnit/MockMvc, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
 - **IA:** Gemini (Vertex AI), OpenAI API, DeepSeek API
 - **Power Platform:** Power Apps, Power Automate, Power BI
