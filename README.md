@@ -1,16 +1,56 @@
-## Hi there 👋
+# Pedro Henrique Torisu Lemos
 
-<!--
-**PedroHTLemos/PedroHTLemos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.js, TypeScript e React, e uso Python (FastAPI) e Java (Spring Boot) em projetos de back-end. Desde 2023 desenvolvo sistemas web para clientes como freelancer e mantenho o Amillan, um SaaS de planejamento de viagens com IA.
 
-Here are some ideas to get you started:
+**Busco oportunidades como:** Desenvolvedor Full Stack, Desenvolvedor Back-end ou Engenheiro de Software (Júnior/Pleno).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiência
+
+- **Desenvolvedor Full Stack Freelancer** (abr/2023 - atual): sistemas web para clientes. Refatoração full stack do sistema de uma indústria B2B (React + SQL Server para Next.js, Node.js e Supabase), com suporte contínuo desde jan/2025.
+- **Estagiário em Desenvolvimento de Software, dti digital** (abr/2022 - abr/2023): software interno de controle de fluxo de projetos na Power Platform, APIs REST em Node.js e TypeScript, otimização de consultas em SQL Server e CI/CD com Docker.
+- **Diretor de Projetos, Linked - Empresa Júnior da UFSJ** (ago/2019 - jan/2022): coordenação de 32 projetos web (React, JavaScript, HTML e CSS) com equipes de até 6 desenvolvedores.
+
+## Tecnologias
+
+**Utilizadas em projetos**
+
+- **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
+- **Front-end:** React, Next.js, Vite, Angular, JavaScript
+- **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
+- **Testes:** Pytest, k6
+- **DevOps:** Docker, GitHub Actions (CI/CD)
+- **IA:** Gemini (Vertex AI), DeepSeek
+- **Power Platform:** Power Apps, Power Automate, Power BI
+
+**Também conheço:** NestJS, MongoDB
+
+**Em estudo:** AWS Lambda
+
+**Uso acadêmico:** Django
+
+## Projetos em destaque
+
+**[Amillan](https://amillan.com.br)**
+
+SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural. React, Node.js e PostgreSQL/PostGIS, com integração a LLMs (Gemini e DeepSeek) e fallback entre provedores.
+
+**[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
+
+Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key, cache-aside com lock contra cache stampede e testes de carga com k6.
+
+**[AsyncTask Hub](https://github.com/PedroHTLemos/async-task-hub)**
+
+API de processamento assíncrono de imagens com FastAPI, Celery, Redis e PostgreSQL. Implementa idempotência por hash, Dead Letter Queue e retries, com 9 testes em Pytest.
+
+**[Site institucional B2B](https://www.jwell.com.br)** (freelance)
+
+Refatoração full stack com Next.js, Node.js e Supabase, conteúdo em 3 idiomas e painel administrativo.
+
+## Formação
+
+Bacharelado em Ciência da Computação, UFSJ (2018 - colação prevista para dez/2026)
+
+## Links
+
+- LinkedIn: [linkedin.com/in/pedrotorisulemos](https://linkedin.com/in/pedrotorisulemos)
+- Portfólio: [portfolio-pedro-lemos.vercel.app](https://portfolio-pedro-lemos.vercel.app)
