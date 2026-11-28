@@ -17,7 +17,8 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
-- **Testes:** Vitest, Jest, Supertest, Pytest, JUnit/MockMvc, k6
+- **Migrações:** Flyway, Alembic
+- **Testes:** Vitest, Jest, Supertest, Pytest, JUnit/MockMvc, Testcontainers, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
 - **IA:** Gemini (Vertex AI), OpenAI API, DeepSeek API
 - **Power Platform:** Power Apps, Power Automate, Power BI
@@ -38,13 +39,17 @@ SaaS de planejamento de viagens que gera roteiros a partir de descrições em li
 
 Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e 62 testes de integração (Jest + Supertest) contra PostgreSQL real, rodando no GitHub Actions.
 
-**[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
+**[API de Pedidos e Estoque](https://github.com/PedroHTLemos/api-pedidos-estoque-spring)**
 
-Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, 37 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
+Sistema de pedidos com baixa de estoque atômica sob concorrência e estorno no cancelamento. Java 17, Spring Boot, Spring Security (JWT), MySQL, Flyway e Angular. Um teste de concorrência com 20 threads expôs um deadlock no InnoDB, corrigido pela ordem de aquisição dos locks. 120 testes no back-end com Testcontainers e 40 no front-end, rodando no GitHub Actions.
 
 **[AsyncTask Hub](https://github.com/PedroHTLemos/async-task-hub)**
 
-API de processamento assíncrono de imagens com FastAPI, Celery, Redis e PostgreSQL. Implementa idempotência por hash, Dead Letter Queue e retries, com 9 testes em Pytest.
+Processamento assíncrono com FastAPI, Celery, Redis e PostgreSQL. Idempotência por índice único parcial, retries com backoff exponencial, Dead Letter Queue com reprocessamento administrativo e degradação controlada com o Redis fora do ar (503 de 97 s para ~6 s). 94 testes, sendo 7 de integração com Testcontainers, e CI com 4 jobs.
+
+**[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
+
+Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, 37 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
 
 **[Site institucional B2B](https://www.jwell.com.br)** (freelance)
 
