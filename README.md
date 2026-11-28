@@ -14,7 +14,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 
 **Utilizadas em projetos**
 
-- **Back-end:** Node.js, TypeScript, Express, Python, FastAPI, Celery, Java, Spring Boot
+- **Back-end:** Node.js, TypeScript, Express, Zod, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
 - **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
 - **Migrações:** Flyway, Alembic
@@ -37,7 +37,7 @@ SaaS de planejamento de viagens que gera roteiros a partir de descrições em li
 
 **[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
 
-Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e 62 testes de integração (Jest + Supertest) contra PostgreSQL real, rodando no GitHub Actions.
+Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e fila de renovação no front-end para requisições concorrentes, validação de entrada com Zod e 65 testes de integração (Jest + Supertest) contra PostgreSQL real, rodando no GitHub Actions.
 
 **[API de Pedidos e Estoque](https://github.com/PedroHTLemos/api-pedidos-estoque-spring)**
 
@@ -49,7 +49,7 @@ Processamento assíncrono com FastAPI, Celery, Redis e PostgreSQL. Idempotência
 
 **[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
 
-Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, 37 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
+Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, falhas da origem mapeadas para 502/504, 38 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
 
 **[Site institucional B2B](https://www.jwell.com.br)** (freelance)
 
