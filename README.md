@@ -1,14 +1,19 @@
 # Pedro Henrique Torisu Lemos
 
-Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.js, TypeScript e React, e uso Python (FastAPI) e Java (Spring Boot) em projetos de back-end. Desde 2023 desenvolvo sistemas web para clientes como freelancer e mantenho o Amillan, um SaaS de planejamento de viagens com IA.
+Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.js, TypeScript e React, e uso Python (FastAPI) e Java (Spring Boot) em projetos de back-end. Desde 2023 desenvolvo sistemas web para clientes como freelancer e mantenho o Amillan, um SaaS de planejamento de viagens com IA, com apps na App Store e na Play Store.
+
+📍 Ouro Branco, MG · remoto, híbrido ou presencial
 
 **Busco oportunidades como:** Desenvolvedor Full Stack, Desenvolvedor Back-end ou Engenheiro de Software (Júnior/Pleno).
 
 ## Experiência
 
+- **Desenvolvedor Full Stack, Amillan** (mar/2026 - atual): produto SaaS próprio em produção, na web e em apps iOS e Android. Arquitetura, APIs em Node.js/TypeScript, React, PostgreSQL/PostGIS, integração com LLMs, pagamentos com Stripe e CI/CD.
 - **Desenvolvedor Full Stack Freelancer** (abr/2023 - atual): sistemas web para clientes. Refatoração full stack do sistema de uma indústria B2B (React + SQL Server para Next.js, Node.js e Supabase), com suporte contínuo desde jan/2025.
 - **Estagiário em Desenvolvimento de Software, dti digital** (abr/2022 - abr/2023): software interno de controle de fluxo de projetos na Power Platform, APIs REST em Node.js e TypeScript, otimização de consultas em SQL Server e CI/CD com Docker.
-- **Diretor de Projetos, Linked - Empresa Júnior da UFSJ** (ago/2019 - jan/2022): coordenação de 32 projetos web (React, JavaScript, HTML e CSS) com equipes de até 6 desenvolvedores.
+- **Linked - Empresa Júnior da UFSJ** (ago/2019 - jan/2022)
+  - **Diretor de Projetos** (jan/2021 - jan/2022): coordenação de 32 projetos web com equipes de até 6 desenvolvedores.
+  - **Desenvolvedor Front-end, Setor de Projetos** (ago/2019 - jan/2021): sites e sistemas web com React, JavaScript, HTML e CSS.
 
 ## Tecnologias
 
@@ -20,7 +25,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 - **Migrações:** Flyway, Alembic
 - **Testes:** Vitest, Jest, Supertest, Pytest, JUnit/MockMvc, Testcontainers, k6
 - **DevOps:** Docker, GitHub Actions (CI/CD)
-- **IA:** Gemini (Vertex AI), OpenAI API, DeepSeek API
+- **IA:** Gemini (Vertex AI), DeepSeek, OpenAI API, orquestração entre provedores de LLM com fallback
 - **Power Platform:** Power Apps, Power Automate, Power BI
 
 **Também conheço:** NestJS, MongoDB
@@ -33,7 +38,7 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 
 **[Amillan](https://amillan.com.br)**
 
-SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural. React, Node.js e PostgreSQL/PostGIS, com IA no Gemini (Vertex AI), validação das respostas e cerca de 5.900 testes automatizados.
+SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural, em produção na web e em apps iOS e Android (Capacitor). React, Node.js e PostgreSQL/PostGIS, rotas com OSRM e pagamentos com Stripe. Na fase inicial, a geração alternava entre dois provedores de LLM (Gemini e DeepSeek) com fallback automático; hoje roda no Gemini (Vertex AI), com validação das respostas e cerca de 5.900 testes automatizados.
 
 **[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
 
