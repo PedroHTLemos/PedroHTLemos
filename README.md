@@ -54,7 +54,7 @@ Processamento assíncrono com FastAPI, Celery, Redis e PostgreSQL. Idempotência
 
 **[API Gateway com Rate Limiting e Cache](https://github.com/PedroHTLemos/api-gateway-rate-limit-cache)**
 
-Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, falhas da origem mapeadas para 502/504, 38 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
+Gateway em FastAPI e Redis com rate limiting (Fixed Window e Sliding Window), limites por tier de API key e cache-aside com lock contra cache stampede. Operações atômicas no Redis com scripts Lua, falhas da origem mapeadas para 502/504, 41 testes automatizados (incluindo concorrência) rodando no GitHub Actions e testes de carga com k6.
 
 **[Site institucional B2B](https://www.jwell.com.br)** (freelance)
 
