@@ -1,6 +1,6 @@
 # Pedro Henrique Torisu Lemos
 
-Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.js, TypeScript e React, e uso Python (FastAPI) e Java (Spring Boot) em projetos de back-end. Desde 2023 desenvolvo sistemas web para clientes como freelancer e mantenho o Amillan, um SaaS de planejamento de viagens com IA, com apps na App Store e na Play Store.
+Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.js, TypeScript e React, e uso Python (FastAPI) e Java (Spring Boot) em projetos de back-end, incluindo aplicações com IA generativa e RAG. Desde 2023 desenvolvo sistemas web para clientes como freelancer e mantenho o Amillan, um SaaS de planejamento de viagens com IA, com apps na App Store e na Play Store.
 
 📍 Ouro Branco, MG · remoto, híbrido ou presencial
 
@@ -21,14 +21,14 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 
 - **Back-end:** Node.js, TypeScript, Express, Zod, Python, FastAPI, Celery, Java, Spring Boot
 - **Front-end:** React, Next.js, Vite, Angular, JavaScript
-- **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis
+- **Bancos de dados:** PostgreSQL, PostGIS, Prisma, Supabase, SQL Server, MySQL, Redis, pgvector
 - **Migrações:** Flyway, Alembic
 - **Testes:** Vitest, Jest, Supertest, Pytest, JUnit/MockMvc, Testcontainers, k6
-- **DevOps:** Docker, GitHub Actions (CI/CD)
-- **IA:** Gemini (Vertex AI), DeepSeek, OpenAI API, orquestração entre provedores de LLM com fallback
+- **DevOps:** Docker, GitHub Actions (CI/CD), Vercel
+- **IA:** Gemini (Vertex AI), DeepSeek, OpenAI API, RAG, embeddings e orquestração entre provedores de LLM com fallback
 - **Power Platform:** Power Apps, Power Automate, Power BI
 
-**Também conheço:** NestJS, MongoDB
+**Também conheço:** NestJS, Fastify, Drizzle ORM, MongoDB
 
 **Em estudo:** AWS Lambda
 
@@ -39,6 +39,10 @@ Desenvolvedor Full Stack com foco em back-end. Trabalho principalmente com Node.
 **[Amillan](https://amillan.com.br)**
 
 SaaS de planejamento de viagens que gera roteiros a partir de descrições em linguagem natural, em produção na web e em apps iOS e Android (Capacitor). React, Node.js e PostgreSQL/PostGIS, rotas com OSRM e pagamentos com Stripe. Na fase inicial, a geração alternava entre dois provedores de LLM (Gemini e DeepSeek) com fallback automático; hoje roda no Gemini (Vertex AI), com validação das respostas e cerca de 5.900 testes automatizados.
+
+**[RIdar](https://github.com/PedroHTLemos/ridar)** · [demo](https://ridar-demo.vercel.app)
+
+Assistente RAG que responde perguntas sobre releases trimestrais de empresas da B3 (WEG, Magalu, Itaú e Petrobras), citando documento e página, e recusa quando a informação não está na base. FastAPI, PostgreSQL com pgvector, embeddings do Gemini, geração com DeepSeek e front-end em React. Avaliação versionada com 40 perguntas: 26 de 26 respostas com o valor certo citado e 14 de 14 recusas com o motivo certo. A busca híbrida foi medida e não adotada, por ganhar só 1 item. Demo pública com limite por IP e teto de orçamento, 483 testes no back-end e 95 no front-end no GitHub Actions.
 
 **[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
 
