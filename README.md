@@ -71,4 +71,4 @@ Bacharelado em Ciência da Computação, UFSJ (2018 - colação prevista para de
 ## Links
 
 - LinkedIn: [linkedin.com/in/pedrotorisulemos](https://linkedin.com/in/pedrotorisulemos)
-- Portfólio: [portfolio-pedro-lemos.vercel.app](https://portfolio-pedro-lemos.vercel.app)
+- Portfólio: [pedrotorisu.com.br](https://pedrotorisu.com.br)
