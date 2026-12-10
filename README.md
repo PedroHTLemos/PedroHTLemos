@@ -44,9 +44,9 @@ SaaS de planejamento de viagens que gera roteiros a partir de descrições em li
 
 Assistente RAG que responde perguntas sobre releases trimestrais de empresas da B3 (WEG, Magalu, Itaú e Petrobras), citando documento e página, e recusa quando a informação não está na base. FastAPI, PostgreSQL com pgvector, embeddings do Gemini, geração com DeepSeek e front-end em React. Avaliação versionada com 40 perguntas: 26 de 26 respostas com o valor certo citado e 14 de 14 recusas com o motivo certo. A busca híbrida foi medida e não adotada, por ganhar só 1 item. Demo pública com limite por IP e teto de orçamento, 483 testes no back-end e 95 no front-end no GitHub Actions.
 
-**[Orkest](https://github.com/PedroHTLemos/task-manager-api)**
+**[Orkest](https://github.com/PedroHTLemos/task-manager-api)** · [demo](https://orkest-demo.vercel.app)
 
-Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e fila de renovação no front-end para requisições concorrentes, validação de entrada com Zod e 65 testes de integração (Jest + Supertest) contra PostgreSQL real, rodando no GitHub Actions.
+Gerenciador de tarefas por equipe com Kanban, workspaces e permissões por papel (ADMIN/MEMBER). Node.js, Express, TypeScript, Prisma e PostgreSQL no back-end, React e TanStack Query no front-end. JWT com rotação de refresh token e fila de renovação para requisições concorrentes. API preparada para ficar pública, com CORS por lista de origens, validação com Zod, rate limit no login e cadastro fechado. 118 testes na API, a maior parte de integração contra PostgreSQL real, e 41 no front-end, rodando no GitHub Actions. Demo na Vercel com banco no Neon e reset diário.
 
 **[API de Pedidos e Estoque](https://github.com/PedroHTLemos/api-pedidos-estoque-spring)**
 
